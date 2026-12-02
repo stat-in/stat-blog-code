@@ -4,3 +4,4 @@ yaml
 jsonlite
 testthat
 glmnet
+lavaan
